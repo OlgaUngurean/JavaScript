@@ -1,0 +1,13 @@
+#button{
+    padding: 10px 20px;
+    background-color: #2596be;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+#mesaj{
+    margin-top: 16px;
+    font-weight: bold;
+
+}
